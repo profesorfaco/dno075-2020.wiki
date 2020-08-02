@@ -59,3 +59,17 @@ Atributos y variables también nos permiten establecer vínculos y recursos. As�
 ```
 <a href="http://www.google.cl"><img src="selfie.jpg"></a>
 ```
+
+- - - - - - - - 
+
+- - - - - 
+
+Para más información, se recomienda consultar:
+
+- [Introducción a HTML](https://developer.mozilla.org/es/docs/Learn/HTML/Introduccion_a_HTML)
+
+- [HTML Tutorial | w3schools.com](https://www.w3schools.com/html/default.asp)
+
+- [Element Index | HTML5 Doctor](http://html5doctor.com/element-index/)
+
+- **[HTML5 Cheat Sheet](https://websitesetup.org/HTML5-cheat-sheet.pdf)**
