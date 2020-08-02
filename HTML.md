@@ -62,8 +62,6 @@ Atributos y variables también nos permiten establecer vínculos y recursos. As�
 
 - - - - - - - - 
 
-- - - - - 
-
 Para más información, se recomienda consultar:
 
 - [Introducción a HTML](https://developer.mozilla.org/es/docs/Learn/HTML/Introduccion_a_HTML)
