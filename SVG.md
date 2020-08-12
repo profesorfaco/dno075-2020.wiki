@@ -1,5 +1,3 @@
-## SVG 
-
 SVG es Scalable Vector Graphics. Este dialecto ofrece una serie de elementos gráficos vectoriales, en los que se deben usar atributos para establecer sus características básicas, incluyendo su posición en un plano. 
 
 Por ejemplo, puedo definir que quiero un círculo (circle), cuyo centro esté en una coordenada horitonzal (cx) y otra vertical (cy), con cierto radio (r): `<circle cx="10" cy="10" r="10"/>`
