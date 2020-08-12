@@ -1,5 +1,3 @@
-#### HTML
-
 HTML es Lenguaje de Marcado para Hipertextos (HyperText Markup Language), un lenguaje utilizado para describir (no para programar). 
 
 [HTML5](https://developer.mozilla.org/es/docs/HTML/HTML5) es la versión más reciente de este lenguaje. 
