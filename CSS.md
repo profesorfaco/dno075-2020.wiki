@@ -58,12 +58,14 @@ Una regla CSS puede apuntar a cualquier elemento que tenga una clase (class) det
 También podemos apuntar a cualquier elemento que tenga una identidad (id) determinada. La diferencia con el caso anterior, es que se recomienda entregarle a un único elemento una identidad:
 
 ```
-#francisca{
+#cristina{
   color:rgba(255,200,200,1);
 }
 ```
 
-**Ahora bien, para que cada regla CSS afecte al elemento HTML correspondiente, nos falta mencionar algo más: Cómo conectar a un conjunto de reglas CSS con un determinado conjunto de elementos HTML (sea parte de una o varias páginas HTML).**
+- - - - - - - - - - - -
+
+**Para que cada regla CSS afecte al elemento HTML correspondiente, nos falta mencionar algo más: Cómo conectar a un conjunto de reglas CSS con un determinado conjunto de elementos HTML (sea parte de una o varias páginas HTML).**
 
 La respuesta es doble, porque hay dos posibilidades: 
 
