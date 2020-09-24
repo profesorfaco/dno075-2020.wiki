@@ -65,11 +65,9 @@ También podemos apuntar a cualquier elemento que tenga una identidad (id) deter
 
 - - - - - - - - - - - -
 
-**Para que cada regla CSS afecte al elemento HTML correspondiente, nos falta mencionar algo más: Cómo conectar a un conjunto de reglas CSS con un determinado conjunto de elementos HTML (sea parte de una o varias páginas HTML).**
+**Para que cada regla CSS afecte al elemento HTML correspondiente, tenemos que conectarla con el documento que la contiene:**
 
-La respuesta es doble, porque hay dos posibilidades: 
-
-1. Incluyéndolas en la cabeza del documento HTML:
+1. Incluyéndola en la cabeza del documento HTML:
 
 ```
 <style>
@@ -82,7 +80,7 @@ body{
 </style>
 ```
 
-2. Vinculando un documento CSS independiente, dentro de la cabeza del documento HTML:
+2. Incluyéndola en un documento CSS independiente que debe ser vinculado dentro de la cabeza del documento HTML:
 
 ```
 <link rel="stylesheet" href="estilo.css" type="text/css">
