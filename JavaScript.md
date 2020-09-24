@@ -1,14 +1,16 @@
-<p>Javascript es un lenguaje de programación que, originalmente, se ejecuta del <a href="https://es.wikipedia.org/wiki/Lado_del_cliente">lado del cliente</a> para crear interactividad dinámica en páginas web. 
+<p>Javascript es un lenguaje de programación que, originalmente, se ejecuta del <a href="https://es.wikipedia.org/wiki/Lado_del_cliente">lado del cliente</a> para aportar interactividad y dinamismo a las páginas web.
 
 Cuando [JavaScript](https://developer.mozilla.org/es/docs/Web/JavaScript/Guide) se ejecuta, no modifica directamente el código fuente de la página web sino que el [DOM](https://es.wikipedia.org/wiki/Document_Object_Model) de la misma. Nosotros podemos seguirle la pista a esta ejecución mediante la [Consola de JavaScript](https://transferwise.com/es/help/article/2247654/tecnico-navegador/como-abrir-la-consola-de-tu-navegador) que incluyen los navegadores.
 
-JavaScript se puede incluir en los elementos HTML, como variable de un atributo: 
+JavaScript se puede incluir dentro de un elemento HTML, como variable de un atributo: 
 
 ```
 <button onclick="alert('Soy una alerta');">Soy un botón</button>
 ```
 
-También se puede incluir o vincular entre <code>&lt;script&gt;&lt;/script&gt;</code>. En el primer caso:
+También se puede agregar o vincular entre <code>&lt;script&gt;&lt;/script&gt;</code>. 
+
+Cuando se le agrega, puede verse así: 
 
 ```
 <button onclick="esto()">Soy un botón</button>
@@ -19,14 +21,12 @@ También se puede incluir o vincular entre <code>&lt;script&gt;&lt;/script&gt;</
 </script>
 ```
 
-Y en el segundo caso: 
+Cuando se le vincula, puede verse así: 
 
 ```
 <button onclick="esto()">Soy un botón</button>
 <script src="vinculado.js"></script>
 ```
-
-Una vez incluido en la página web, con este lenguaje, redactado con la "ortografía" y "gramática" correspondientes, podemos crear programas que serán ejecutados en el navegador en el que se visualice la página.
 
 - - - - - - -
 
