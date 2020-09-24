@@ -22,7 +22,7 @@ alert("Soy una alerta");
 }
 </script>
 ```
-Cuando se le vincula un JavaScript como documento independiente, con extensión `.js`, puede verse así: 
+Cuando se vincula JavaScript como documento independiente, con extensión `.js`, puede verse así: 
 
 ```
 <button onclick="dale()">Soy un botón</button>
