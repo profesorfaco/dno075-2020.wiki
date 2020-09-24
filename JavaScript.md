@@ -57,17 +57,18 @@ alert("Soy una alerta");
 $("button").click(dale);
 </script>
 ```
+
 Noten que se agrega una línea que está vinculando a la biblioteca correspondiente (una versión *minificada* de [jQuery](https://jquery.com/)), y lo que sigue se simplifica tanto como se puede simplificar la preparación de un almuerzo con Sopas MAGGI®.
 
-La analogía del cocinar con ingredientes recién comprados y cocinar con comida en polvo puede ser útil para entender el sentido de las bibliotecas de JavaScript. Puedes no ser cocinero ni programador, pero con una ayuda de un sobre de comida en polvo o una biblioteca de JavaScript puedes obtener un resultado específico, de calidad suficientemente parecida.
+La analogía del cocinar con ingredientes frescos y cocinar con comida en polvo puede ser útil para entender el sentido de las bibliotecas de JavaScript. Sin ser cocinero ni programador, pero con la ayuda de un sobre de comida en polvo o una biblioteca de JavaScript, puedes obtener un resultado específico, de calidad suficiente.
 
-Podemos estirar esta analogía para insistir en la especificidad. En el supermercado puedes encontrar jugo en polvo, jalea en polvo y sopas en polvo, pero no conviene preparar un jugo con jalea en polvo, ni menos jalea con sopa en polvo. Existen muchas bibliotecas y cada cual tiene su uso, por ejemplo: 
+Y podemos estirar esta analogía para insistir en la especificidad, en el supermercado puedes encontrar jugo en polvo, jalea en polvo y sopas en polvo, pero no conviene preparar un jugo con jalea en polvo, ni podrás hacer jalea con sopa en polvo. Existen muchas bibliotecas y cada cual tiene su uso, por ejemplo: 
 
-- jQuery es una biblioteca de JavaScript que simplifica la manipulación del DOM y los eventos, además del desarrollo animaciones y la interacción con AJAX.
+- [jQuery](https://jquery.com/) es una biblioteca de JavaScript que simplifica la manipulación del DOM y los eventos, además del desarrollo animaciones y la interacción con AJAX.
 
-- D3.js es una biblioteca de JavaScript que hace uso de SVG, HTML5, y CSS para simplificar la manipulación documentos basados en datos.
+- [D3.js](https://d3js.org/) es una biblioteca de JavaScript que integra SVG, HTML5, y CSS para simplificar la manipulación de documentos basados en datos.
    
-- p5.js es una biblioteca de JavaScript para la programación creativa, que busca hacer que programar sea accesible e inclusivo para artistas, diseñadores, educadores, principiantes y cualquier otra persona.
+- [p5.js](https://p5js.org/es/) es una biblioteca de JavaScript que hace accesible e inclusiva la programación creativa.
 
 - - - - - - -
 
