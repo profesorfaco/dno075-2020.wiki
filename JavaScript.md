@@ -22,7 +22,6 @@ alert("Soy una alerta");
 }
 </script>
 ```
-
 Cuando se le vincula un JavaScript como documento independiente, con extensión `.js`, puede verse así: 
 
 ```
@@ -30,7 +29,9 @@ Cuando se le vincula un JavaScript como documento independiente, con extensión 
 <script src="vinculado.js"></script>
 ```
 
-Ahora bien, esto también podría resolverse sin agregar atributos al elemento HTML:
+- - - - - - - - - - - 
+
+Que un botón puedan interactuar de modo específico también puede resolverse sin que se agreguen atributos a este elemento HTML:
 
 ```
 <button>Soy un botón</button>
@@ -42,7 +43,7 @@ document.getElementsByTagName("button")[0].addEventListener('click', dale);
 </script>
 ```
 
-Noten que el `<button></button>` no tiene un atributo `onClick`. Desde JavaScript podríamos tomar el primer botón en el documento (posición 0) y agregarle lo necesario para sea el clic de tal botón, y no otro, el que despliegue la alerta.
+Noten que el `<button></button>` no tiene un atributo `onClick`. También noten que desde JavaScript puedo tomar el primero de tales elementos en el documento (posición 0) y agregarle lo necesario para sea el clic de tal botón, y no otro, el que despliegue la alerta.
 
 Pero no podríamos tomar de modo directo todos los botones en el documento, a menos que nos apoyemos en bibliotecas de JavaScript tales como [jQuery](https://jquery.com/):
 
@@ -56,7 +57,17 @@ alert("Soy una alerta");
 $("button").click(dale);
 </script>
 ```
-Noten que se agrega una línea que está vinculando a la biblioteca correspondiente (una versión *minificada* de [jQuery](https://jquery.com/)), y lo que sigue se simplifica tanto como se puede simplificar la preparación de un almuerzo con Sopas MAGGI®. 
+Noten que se agrega una línea que está vinculando a la biblioteca correspondiente (una versión *minificada* de [jQuery](https://jquery.com/)), y lo que sigue se simplifica tanto como se puede simplificar la preparación de un almuerzo con Sopas MAGGI®.
+
+La analogía del cocinar con ingredientes recién comprados y cocinar con comida en polvo puede ser útil para entender el sentido de las bibliotecas de JavaScript. Puedes no ser cocinero ni programador, pero con una ayuda de un sobre de comida en polvo o una biblioteca de JavaScript puedes obtener un resultado específico, de calidad suficientemente parecida.
+
+Podemos estirar esta analogía para insistir en la especificidad. En el supermercado puedes encontrar jugo en polvo, jalea en polvo y sopas en polvo, pero no conviene preparar un jugo con jalea en polvo, ni menos jalea con sopa en polvo. Existen muchas bibliotecas y cada cual tiene su uso, por ejemplo: 
+
+- jQuery es una biblioteca de JavaScript que simplifica la manipulación del DOM y los eventos, además del desarrollo animaciones y la interacción con AJAX.
+
+- D3.js es una biblioteca de JavaScript que hace uso de SVG, HTML5, y CSS para simplificar la manipulación documentos basados en datos.
+   
+- p5.js es una biblioteca de JavaScript para la programación creativa, que busca hacer que programar sea accesible e inclusivo para artistas, diseñadores, educadores, principiantes y cualquier otra persona.
 
 - - - - - - -
 
