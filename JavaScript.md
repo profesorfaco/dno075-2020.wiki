@@ -72,7 +72,7 @@ La analogía del cocinar con ingredientes frescos y cocinar con comida en polvo 
 
 Y podemos estirar esta analogía para insistir en la especificidad, porque en el supermercado puedes encontrar jugo en polvo, jalea en polvo y sopas en polvo, pero no conviene preparar un jugo con jalea en polvo, ni podrás hacer jalea con sopa en polvo. Existen muchas bibliotecas y cada cual tiene su uso, por ejemplo: 
 
-- [jQuery](https://jquery.com/) es una biblioteca de JavaScript que simplifica la manipulación del DOM y los eventos, además del desarrollo animaciones y la interacción con AJAX.
+- [jQuery](https://jquery.com/) es una biblioteca de JavaScript que simplifica la manipulación del DOM y la definición de eventos, además del desarrollo animaciones y la interacción con AJAX.
 
 - [D3.js](https://d3js.org/) es una biblioteca de JavaScript que integra SVG, HTML5, y CSS para simplificar la manipulación de documentos basados en datos.
    
