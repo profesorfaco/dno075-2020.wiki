@@ -45,7 +45,7 @@ document.getElementsByTagName("button")[0].addEventListener('click', dale);
 
 Noten que el `<button></button>` no tiene un atributo `onClick`. También noten que desde JavaScript puedo tomar el primero de tales elementos en el documento (posición 0) y agregarle lo necesario para sea el clic de tal botón, y no otro, el que despliegue la alerta.
 
-Pero no podríamos tomar de modo directo todos los botones en el documento, a menos que nos apoyemos en bibliotecas de JavaScript tales como [jQuery](https://jquery.com/):
+Sin utilizar un [bucle](https://developer.mozilla.org/es/docs/Web/JavaScript/Guide/Bucles_e_iteraci%C3%B3n) no podríamos tomar todos los botones en el documento, a menos que nos apoyemos en bibliotecas de JavaScript tales como [jQuery](https://jquery.com/):
 
 ```
 <button>Soy un botón</button>
