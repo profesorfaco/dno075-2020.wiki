@@ -29,9 +29,17 @@ Cuando se vincula JavaScript como documento independiente, con extensión `.js`,
 <script src="vinculado.js"></script>
 ```
 
+Y el documento `vinculado.js` se vería así:
+
+```
+function dale(){
+alert("Soy una alerta");
+}
+```
+
 - - - - - - - - - - - 
 
-Que un botón puedan interactuar de modo específico también puede resolverse sin que se agreguen atributos a este elemento HTML:
+Que este botón puedan interactuar de modo específico también puede resolverse sin que se le agreguen atributos:
 
 ```
 <button>Soy un botón</button>
@@ -43,7 +51,7 @@ document.getElementsByTagName("button")[0].addEventListener('click', dale);
 </script>
 ```
 
-Noten que el `<button></button>` no tiene un atributo `onClick`. También noten que desde JavaScript puedo tomar el primero de tales elementos en el documento (posición 0) y agregarle lo necesario para sea el clic de tal botón, y no otro, el que despliegue la alerta.
+Noten que el `<button></button>` ya no tiene un atributo `onClick`. También noten que desde JavaScript puedo tomar el primero de tales elementos en el documento (posición 0) y agregarle lo necesario para que sea el clic de tal botón, y no otro, el que despliegue la alerta.
 
 Sin utilizar un [bucle](https://developer.mozilla.org/es/docs/Web/JavaScript/Guide/Bucles_e_iteraci%C3%B3n) no podríamos tomar todos los botones en el documento, a menos que nos apoyemos en bibliotecas de JavaScript tales como [jQuery](https://jquery.com/):
 
@@ -62,7 +70,7 @@ Noten que se agrega una línea que está vinculando a la biblioteca correspondie
 
 La analogía del cocinar con ingredientes frescos y cocinar con comida en polvo puede ser útil para entender el sentido de las bibliotecas de JavaScript. Sin ser cocinero ni programador, pero con la ayuda de un sobre de comida en polvo o una biblioteca de JavaScript, puedes obtener un resultado específico, de calidad suficiente.
 
-Y podemos estirar esta analogía para insistir en la especificidad, en el supermercado puedes encontrar jugo en polvo, jalea en polvo y sopas en polvo, pero no conviene preparar un jugo con jalea en polvo, ni podrás hacer jalea con sopa en polvo. Existen muchas bibliotecas y cada cual tiene su uso, por ejemplo: 
+Y podemos estirar esta analogía para insistir en la especificidad, porque en el supermercado puedes encontrar jugo en polvo, jalea en polvo y sopas en polvo, pero no conviene preparar un jugo con jalea en polvo, ni podrás hacer jalea con sopa en polvo. Existen muchas bibliotecas y cada cual tiene su uso, por ejemplo: 
 
 - [jQuery](https://jquery.com/) es una biblioteca de JavaScript que simplifica la manipulación del DOM y los eventos, además del desarrollo animaciones y la interacción con AJAX.
 
@@ -80,4 +88,6 @@ Y podemos estirar esta analogía para insistir en la especificidad, en el superm
 
 - [JavaScript para Gatos](https://jsparagatos.com/)
 
-- [JavaScript Tutorial](https://www.w3schools.com/js/)
+- [JavaScripting.com - The Database of JavaScript Libraries](https://www.javascripting.com/)
+
+- [jQuery Tutorial](https://www.w3schools.com/jquery/)
