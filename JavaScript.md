@@ -4,6 +4,8 @@ Cuando [JavaScript](https://developer.mozilla.org/es/docs/Web/JavaScript/Guide) 
 
 Nosotros podemos seguirle la pista a esta ejecución mediante la [Consola de JavaScript](https://transferwise.com/es/help/article/2247654/tecnico-navegador/como-abrir-la-consola-de-tu-navegador) que incluyen los navegadores.
 
+- - - - - - - - - - 
+
 JavaScript se puede incluir dentro de un elemento HTML, como variable de un atributo: 
 
 ```
