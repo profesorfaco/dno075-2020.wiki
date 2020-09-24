@@ -21,12 +21,26 @@ Cuando se le agrega, puede verse así:
 </script>
 ```
 
-Cuando se le vincula, puede verse así: 
+Cuando se le vincula un JavaScript como documento independiente, con extensión `.js`, puede verse así: 
 
 ```
 <button onclick="esto()">Soy un botón</button>
 <script src="vinculado.js"></script>
 ```
+
+Ahora bien, esto también podría resolverse sin agregar atributos al elemento HTML:
+
+```
+<button>Soy un botón</button>
+<script>
+function esto(){
+alert("Soy una alerta");
+}
+document.getElementsByTagName("button")[0].addEventListener('click', esto);
+</script>
+```
+
+El `<button></button>` puede ser manipulado sin tener un atributo `onClick`, porque desde JavaScript podríamos tomar el primer botón en el documento para agregarle lo necesario para sea el clic de tal botón, y no otro, el que despliegue la alerta.
 
 - - - - - - -
 
