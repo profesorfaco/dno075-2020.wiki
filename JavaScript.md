@@ -1,6 +1,8 @@
 <p>Javascript es un lenguaje de programación que, originalmente, se ejecuta del <a href="https://es.wikipedia.org/wiki/Lado_del_cliente">lado del cliente</a> para aportar interactividad y dinamismo a las páginas web.
 
-Cuando [JavaScript](https://developer.mozilla.org/es/docs/Web/JavaScript/Guide) se ejecuta, no modifica directamente el código fuente de la página web sino que el [DOM](https://es.wikipedia.org/wiki/Document_Object_Model) de la misma. Nosotros podemos seguirle la pista a esta ejecución mediante la [Consola de JavaScript](https://transferwise.com/es/help/article/2247654/tecnico-navegador/como-abrir-la-consola-de-tu-navegador) que incluyen los navegadores.
+Cuando [JavaScript](https://developer.mozilla.org/es/docs/Web/JavaScript/Guide) se ejecuta no modifica directamente el código fuente de la página web sino que el [DOM](https://es.wikipedia.org/wiki/Document_Object_Model) de la misma. 
+
+Nosotros podemos seguirle la pista a esta ejecución mediante la [Consola de JavaScript](https://transferwise.com/es/help/article/2247654/tecnico-navegador/como-abrir-la-consola-de-tu-navegador) que incluyen los navegadores.
 
 JavaScript se puede incluir dentro de un elemento HTML, como variable de un atributo: 
 
@@ -13,18 +15,18 @@ También se puede agregar o vincular entre <code>&lt;script&gt;&lt;/script&gt;</
 Cuando se le agrega, puede verse así: 
 
 ```
-<button onclick="esto()">Soy un botón</button>
+<button onclick="dale()">Soy un botón</button>
 <script>
-	function esto(){
-		alert("Soy una alerta");
-	}
+function dale(){
+alert("Soy una alerta");
+}
 </script>
 ```
 
 Cuando se le vincula un JavaScript como documento independiente, con extensión `.js`, puede verse así: 
 
 ```
-<button onclick="esto()">Soy un botón</button>
+<button onclick="dale()">Soy un botón</button>
 <script src="vinculado.js"></script>
 ```
 
@@ -33,14 +35,28 @@ Ahora bien, esto también podría resolverse sin agregar atributos al elemento H
 ```
 <button>Soy un botón</button>
 <script>
-function esto(){
+function dale(){
 alert("Soy una alerta");
 }
-document.getElementsByTagName("button")[0].addEventListener('click', esto);
+document.getElementsByTagName("button")[0].addEventListener('click', dale);
 </script>
 ```
 
-El `<button></button>` puede ser manipulado sin tener un atributo `onClick`, porque desde JavaScript podríamos tomar el primer botón en el documento para agregarle lo necesario para sea el clic de tal botón, y no otro, el que despliegue la alerta.
+Noten que el `<button></button>` no tiene un atributo `onClick`. Desde JavaScript podríamos tomar el primer botón en el documento (posición 0) y agregarle lo necesario para sea el clic de tal botón, y no otro, el que despliegue la alerta.
+
+Lo que no podríamos hacer de modo directo sería tomar cada uno de los botones, a menos que nos apoyemos en bibliotecas de JavaScript tales como jQuery:
+
+```
+<button>Soy un botón</button>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+<script>
+function dale(){
+alert("Soy una alerta");
+}
+$("button").click(dale);
+</script>
+```
+Noten que se agrega una línea que está vinculando a la biblioteca correspondiente (una versión *minificada* de jQuery), y luego el código agregado se simplifica mucho.
 
 - - - - - - -
 
