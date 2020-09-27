@@ -8,11 +8,11 @@ Pero no corresponde confundir a un <circle/>, con una <ellipse/>, porque la segu
 
 Lo que sí se puede confundir es un cuadrado con una rectángulo, porque para ambos casos corresponde definir ancho y alto: `<rect x="10" y="10" width="100" height="100" />`
 
-Además de los elementos predefinidos que ya se han mencionado, existen: `<line/>`, `<polyline/>`, `<polygon/>` y `<path/>`. También está la `<image/>`. Noten que en todos los casos el cierre exige un `/>`, esto porque SVG define los gráficos en [XML](https://developer.mozilla.org/es/docs/Web/XML/Introducci%C3%B3n_a_XML), y ese cierre le da [validez a las declaraciones de elementos vacíos](https://es.wikipedia.org/wiki/Extensible_Markup_Language#Documentos_XML_bien_formados_y_control_de_errores) en este lenguaje de marcado similar a HTML.
+Además de los elementos predefinidos que ya se han mencionado, existen: `<line/>`, `<polyline/>`, `<polygon/>` y `<path/>`. También está la `<image/>`. Noten que en todos los casos el cierre exige un `/>`, esto porque SVG define los gráficos en [XML](https://developer.mozilla.org/es/docs/Web/XML/Introducci%C3%B3n_a_XML), y ese cierre le da [validez a las declaraciones de elementos vacíos](https://es.wikipedia.org/wiki/Extensible_Markup_Language#Documentos_XML_bien_formados_y_control_de_errores) en este lenguaje de marcado similar a [HTML](https://github.com/profesorfaco/dno075-2020/wiki/HTML).
 
 De otra manera se ve un elemento lleno, así como `<text x="10" y="10">I LOVE SVG</text>`.
 
-Ahora bien, un elemento que en principio es vacío puede convertirse para incluir dentro suyo a otro elemento (vacío) de animación:
+Ahora bien, un elemento vacío puede convertirse para incluir dentro suyo a otro elemento (vacío) de animación:
 
 ```
 <rect x="10" y="10" width="100" height="100" />
@@ -22,7 +22,20 @@ Ahora bien, un elemento que en principio es vacío puede convertirse para inclui
 </rect>
 ```
 
+Tal como pueden ver en el ejemplo recién presentado, una animación en SVG puede aprovechar la propiedad [opacity](https://www.w3schools.com/cssref/css3_pr_opacity.asp) de [CSS](https://github.com/profesorfaco/dno075-2020/wiki/CSS). Lo que insinúa otra posibilidad:
 
+```
+<svg x="0px" y="0px" viewBox="0 0 500 500">
+<style type="text/css">
+.uno{fill:#FF0000;}
+.dos{fill:#FFFFFF; font-family:'Helvetica'; font-size:48px;}
+</style>
+<g>
+<rect x="20" y="20" class="uno" width="460" height="460"/>
+<text transform="matrix(1 0 0 1 115.2812 259.0645)" class="dos">I LOVE SVG</text>
+</g>
+</svg>
+```
 
 - - - - - - - - -
 
