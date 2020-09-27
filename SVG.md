@@ -25,7 +25,7 @@ Ahora bien, un elemento vacío puede convertirse para incluir dentro suyo a otro
 Tal como pueden ver en el ejemplo recién presentado, una animación en SVG puede aprovechar la propiedad [opacity](https://www.w3schools.com/cssref/css3_pr_opacity.asp) de [CSS](https://github.com/profesorfaco/dno075-2020/wiki/CSS). Lo que insinúa otra posibilidad:
 
 ```
-<svg x="0px" y="0px" viewBox="0 0 500 500">
+<svg x="0px" y="0px" viewBox="0 0 500 500" xmlns="http://www.w3.org/2000/svg">
 <style type="text/css">
 .uno{fill:#FF0000;}
 .dos{fill:#FFFFFF; font-family:'Helvetica'; font-size:48px;}
@@ -36,6 +36,7 @@ Tal como pueden ver en el ejemplo recién presentado, una animación en SVG pued
 </g>
 </svg>
 ```
+Dentro del SVG, podemos agregar [CSS](https://github.com/profesorfaco/dno075-2020/wiki/CSS); también podemos afectar los elementos de un SVG desde un CSS aplicado a la página HTML que lo contiene.
 
 - - - - - - - - -
 
