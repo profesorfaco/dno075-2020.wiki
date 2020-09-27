@@ -1,6 +1,25 @@
-SVG es Scalable Vector Graphics. Este dialecto ofrece una serie de elementos gráficos vectoriales, en los que se deben usar atributos para establecer sus características básicas, incluyendo su posición en un plano. 
+SVG es Scalable Vector Graphics. 
+
+Este dialecto ofrece una serie de elementos gráficos vectoriales, en los que se deben usar atributos para establecer sus características básicas, incluyendo su posición en un plano. 
 
 Por ejemplo, puedo definir que quiero un círculo (circle), cuyo centro esté en una coordenada horitonzal (cx) y otra vertical (cy), con cierto radio (r): `<circle cx="10" cy="10" r="10"/>`
+
+Pero no corresponde confundir a un <circle/>, con una <ellipse/>, porque la segunda tiene dos radios posibles, uno horizontal y otro vertical: `<ellipse cx="10" cy="10" rx="5" ry="10" />`  
+
+Lo que sí se puede confundir es un cuadrado con una rectángulo, porque para ambos casos corresponde definir ancho y alto: `<rect x="10" y="10" width="100" height="100" />`
+
+Además de los elementos predefinidos que ya se han mencionado, existen: `<line/>`, `<polyline/>`, `<polygon/>`, `<path/>` y `<image/>`. Noten que en todos los casos el cierre exige un `/>`, esto porque SVG define los gráficos en [XML](https://es.wikipedia.org/wiki/Extensible_Markup_Language#Documentos_XML_bien_formados_y_control_de_errores), y ese cierre le da validez a las declaraciones de elementos vacíos en esta metalenguaje.
+
+Un elemento lleno sería `<text x="10" y="10">I <3 SVG</text>`.
+
+Ahora bien, un elemento que en principio es vacío debe convertirse para incluir, como lleno, dentro suyo, un elemento de animación (que es vacío):
+
+```
+  <rect x="10" y="10" width="100" height="100">
+    <animate attributeType="CSS" attributeName="opacity" from="1" to="0" dur="5s" repeatCount="indefinite" />
+  </rect>
+```
+
 
 - - - - - - - - -
 
