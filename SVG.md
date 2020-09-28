@@ -40,8 +40,7 @@ Como pueden ver en el ejemplo recién presentado, una animación en SVG puede ap
 
 Dentro del SVG podemos agregar [CSS](https://github.com/profesorfaco/dno075-2020/wiki/CSS); y podemos afectar los elementos de un SVG desde un CSS aplicado a la página HTML que lo contiene.
 
-Si ya conoces [CSS](https://github.com/profesorfaco/dno075-2020/wiki/CSS), tu primera idea podría ser: ¡Voy a modificar bordes y fondos con propiedades `border` y `background`, tal como hago con los elementos en [HTML](https://github.com/profesorfaco/dno075-2020/wiki/HTML)! Pero las propiedades que corresponde usar cuando se trata de gráficos en SVG son `stroke` y `fill`; 
-[SVG tiene su propio conjunto de elementos, atributos y propiedades](https://css-tricks.com/svg-properties-and-css/).
+Si ya conoces [CSS](https://github.com/profesorfaco/dno075-2020/wiki/CSS), tu primera idea podría ser: ¡Voy a modificar bordes y fondos con propiedades `border` y `background`, tal como hago con los elementos en [HTML](https://github.com/profesorfaco/dno075-2020/wiki/HTML)! Pero [SVG tiene su propio conjunto de elementos, atributos y propiedades](https://css-tricks.com/svg-properties-and-css/); para el caso correspondería usar las propiedades `stroke` y `fill`.
 
 - - - - - - - - -
 
