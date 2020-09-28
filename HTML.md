@@ -14,7 +14,7 @@ Así, cada elementos HTML es un "sandwich", con las etiquetas como rebanadas de 
 <p>esto es un párrafo</p>
 ```
 
-Aunque también hay elementos HTML que nos obligan a cambiar la analogía del sandwich por canapé:
+Aunque también hay elementos HTML vacíos, que nos obligan a cambiar la analogía del sandwich por canapé:
 
 ```
 <etiqueta>
