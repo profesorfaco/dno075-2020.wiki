@@ -47,7 +47,7 @@ Hay una clase particular de "canapés" que se incluyen entre las etiquetas `<hea
 Ahora salgamos de la cabeza y vamos al cuerpo. Entre las etiquetas `<body></body>`, mediante el uso de atributos y variables se convertir a un simple párrafo en uno que tenga las características de una clase "estudiante" y la identidad de "francisca".
 
 ```
-<p class="estudiante" id="francisca">esto es un párrafo</p>
+<p class="estudiante" id="cristina">esto es un párrafo</p>
 ```
 
 Estas variables, estudiante y francisca, por sí mismas no significan nada, en otro lugar habría que entregarles un significado.
