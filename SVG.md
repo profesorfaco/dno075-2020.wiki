@@ -1,14 +1,14 @@
-SVG es Scalable Vector Graphics. 
+SVG es Scalable Vector Graphics, un estándar abierto desarrollado por el W3C desde 1999. Es muy similar a lenguaje [HTML](https://github.com/profesorfaco/dno075-2020/wiki/HTML), tanto que le podemos llamar dialecto.
 
-Este dialecto ofrece una serie de elementos gráficos vectoriales, en los que se deben usar atributos para establecer sus características básicas, incluyendo su posición en un plano. 
+Este dialecto ofrece una serie de elementos gráficos vectoriales en los que se deben usar atributos específicos para establecer sus características básicas. 
 
-Por ejemplo, puedo definir que quiero un círculo, cuyo centro esté en una coordenada horitonzal (cx) y otra vertical (cy), con cierto radio (r): `<circle cx="10" cy="10" r="10"/>`
+Por ejemplo, puedo definir un círculo cuyo centro esté en una coordenada horitonzal (cx) y otra vertical (cy), con cierto radio (r): `<circle cx="10" cy="10" r="10"/>`
 
 Pero no corresponde confundir a un [`<circle/>`](https://developer.mozilla.org/es/docs/Web/SVG/Element/circle) con una [`<ellipse/>`](https://developer.mozilla.org/es/docs/Web/SVG/Element/ellipse), porque la segunda tiene dos radios posibles, uno horizontal y otro vertical: `<ellipse cx="10" cy="10" rx="5" ry="10" />`  
 
 Lo que sí se puede confundir es un cuadrado con una rectángulo, porque para ambos casos corresponde definir como [`<rect/>`](https://developer.mozilla.org/es/docs/Web/SVG/Element/rect), por ejemplo: `<rect x="10" y="10" width="100" height="100" />`
 
-Además de los elementos predefinidos que ya se han mencionado, existen: [`<line/>`](https://developer.mozilla.org/es/docs/Web/SVG/Element/line), [`<polyline/>`](https://developer.mozilla.org/es/docs/Web/SVG/Element/polyline), [`<polygon/>`](https://developer.mozilla.org/es/docs/Web/SVG/Element/polygon) y [`<path/>`](https://developer.mozilla.org/es/docs/Web/SVG/Element/path). También está la `<image/>`. Noten que en todos los casos el cierre exige un `/>`, esto porque SVG define los gráficos en [XML](https://developer.mozilla.org/es/docs/Web/XML/Introducci%C3%B3n_a_XML), y ese cierre le da [validez a las declaraciones de elementos vacíos](https://es.wikipedia.org/wiki/Extensible_Markup_Language#Documentos_XML_bien_formados_y_control_de_errores) en este lenguaje de marcado que es similar a [HTML](https://github.com/profesorfaco/dno075-2020/wiki/HTML).
+Además de los elementos predefinidos que ya se han mencionado, existen: [`<line/>`](https://developer.mozilla.org/es/docs/Web/SVG/Element/line), [`<polyline/>`](https://developer.mozilla.org/es/docs/Web/SVG/Element/polyline), [`<polygon/>`](https://developer.mozilla.org/es/docs/Web/SVG/Element/polygon) y [`<path/>`](https://developer.mozilla.org/es/docs/Web/SVG/Element/path). También está la [`<image/>`](https://developer.mozilla.org/es/docs/Web/SVG/Element/image). Noten que en todos los casos el cierre exige un `/>`, esto porque SVG define los gráficos en [XML](https://developer.mozilla.org/es/docs/Web/XML/Introducci%C3%B3n_a_XML), y ese cierre le da [validez a las declaraciones de elementos vacíos](https://es.wikipedia.org/wiki/Extensible_Markup_Language#Documentos_XML_bien_formados_y_control_de_errores) en este dialecto.
 
 Un elemento lleno se puede ver de otra manera: `<text x="10" y="10">I LOVE SVG</text>`.
 
