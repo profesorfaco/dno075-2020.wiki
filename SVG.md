@@ -4,7 +4,7 @@ Este dialecto ofrece una serie de elementos gráficos vectoriales, en los que se
 
 Por ejemplo, puedo definir que quiero un círculo, cuyo centro esté en una coordenada horitonzal (cx) y otra vertical (cy), con cierto radio (r): `<circle cx="10" cy="10" r="10"/>`
 
-Pero no corresponde confundir a un [`<circle/>`](https://developer.mozilla.org/es/docs/Web/SVG/Element/circle), con una [`<ellipse/>`](https://developer.mozilla.org/es/docs/Web/SVG/Element/ellipse), porque la segunda tiene dos radios posibles, uno horizontal y otro vertical: `<ellipse cx="10" cy="10" rx="5" ry="10" />`  
+Pero no corresponde confundir a un [`<circle/>`](https://developer.mozilla.org/es/docs/Web/SVG/Element/circle) con una [`<ellipse/>`](https://developer.mozilla.org/es/docs/Web/SVG/Element/ellipse), porque la segunda tiene dos radios posibles, uno horizontal y otro vertical: `<ellipse cx="10" cy="10" rx="5" ry="10" />`  
 
 Lo que sí se puede confundir es un cuadrado con una rectángulo, porque para ambos casos corresponde definir como [`<rect/>`](https://developer.mozilla.org/es/docs/Web/SVG/Element/rect), por ejemplo: `<rect x="10" y="10" width="100" height="100" />`
 
