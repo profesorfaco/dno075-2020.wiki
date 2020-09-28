@@ -18,7 +18,7 @@ Ahora bien, un elemento vacío puede convertirse para incluir dentro suyo a otro
 <svg x="0px" y="0px" viewBox="0 0 240 100" xmlns="http://www.w3.org/2000/svg">
 	<rect x="10" y="10" width="100" height="100" />
 	<rect x="120" y="10" width="100" height="100">
-		<animate attributeType="CSS" attributeName="opacity" from="1" to="0" dur="5s" repeatCount="indefinite" />
+		<animate attributeType="CSS" attributeName="opacity" from="1" to="0" dur="5s" />
 	</rect>
 </svg>
 ```
