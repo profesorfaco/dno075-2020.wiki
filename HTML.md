@@ -26,7 +26,7 @@ Ejemplos de estos elementos como "canapé", son:
 <meta>, <hr>, <br>, <img> 
 ```
 
-Si extendemos la analogía, podemos decir que cada elemento, puede estar determinado por uno o varios atributos incluídos en su primera o única rebanada de pan; y cada atributo tiene su variable.
+Si extendemos la analogía, podemos decir que cada elemento puede estar determinado por uno o varios atributos incluidos en su primera o única rebanada de pan; y cada atributo tiene su variable.
 
 Como canapé:
 
