@@ -10,9 +10,9 @@ Lo que sí se puede confundir es un cuadrado con una rectángulo, porque para am
 
 Además de los elementos predefinidos que ya se han mencionado, existen: [`<line/>`](https://developer.mozilla.org/es/docs/Web/SVG/Element/line), [`<polyline/>`](https://developer.mozilla.org/es/docs/Web/SVG/Element/polyline), [`<polygon/>`](https://developer.mozilla.org/es/docs/Web/SVG/Element/polygon) y [`<path/>`](https://developer.mozilla.org/es/docs/Web/SVG/Element/path). También está la `<image/>`. Noten que en todos los casos el cierre exige un `/>`, esto porque SVG define los gráficos en [XML](https://developer.mozilla.org/es/docs/Web/XML/Introducci%C3%B3n_a_XML), y ese cierre le da [validez a las declaraciones de elementos vacíos](https://es.wikipedia.org/wiki/Extensible_Markup_Language#Documentos_XML_bien_formados_y_control_de_errores) en este lenguaje de marcado que es similar a [HTML](https://github.com/profesorfaco/dno075-2020/wiki/HTML).
 
-De otra manera se ve un elemento lleno. Por ejemplo: `<text x="10" y="10">I LOVE SVG</text>`.
+Un elemento lleno se puede ver de otra manera: `<text x="10" y="10">I LOVE SVG</text>`.
 
-Ahora bien, un elemento vacío puede convertirse para incluir dentro suyo a otro elemento (vacío) de animación:
+Ahora bien, un elemento vacío puede llenarse para incluir una animación:
 
 ```
 <svg x="0px" y="0px" viewBox="0 0 240 100" xmlns="http://www.w3.org/2000/svg">
@@ -23,7 +23,7 @@ Ahora bien, un elemento vacío puede convertirse para incluir dentro suyo a otro
 </svg>
 ```
 
-Tal como pueden ver en el ejemplo recién presentado, una animación en SVG puede aprovechar la propiedad [opacity](https://www.w3schools.com/cssref/css3_pr_opacity.asp) de [CSS](https://github.com/profesorfaco/dno075-2020/wiki/CSS). Lo que insinúa otra posibilidad:
+Como pueden ver en el ejemplo recién presentado, una animación en SVG puede aprovechar la propiedad [opacity](https://www.w3schools.com/cssref/css3_pr_opacity.asp) de [CSS](https://github.com/profesorfaco/dno075-2020/wiki/CSS). Lo que insinúa otra posibilidad:
 
 ```
 <svg x="0px" y="0px" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
@@ -38,9 +38,10 @@ Tal como pueden ver en el ejemplo recién presentado, una animación en SVG pued
 </svg>
 ```
 
-Dentro del SVG, podemos agregar [CSS](https://github.com/profesorfaco/dno075-2020/wiki/CSS); también podemos afectar los elementos de un SVG desde un CSS aplicado a la página HTML que lo contiene.
+Dentro del SVG podemos agregar [CSS](https://github.com/profesorfaco/dno075-2020/wiki/CSS); y podemos afectar los elementos de un SVG desde un CSS aplicado a la página HTML que lo contiene.
 
-Si ya conoces [CSS](https://github.com/profesorfaco/dno075-2020/wiki/CSS), tu primera idea podría ser: ¡Voy a modificar bordes y fondos con propiedades `border` y `background`, tal como hago con los elementos en [HTML](https://github.com/profesorfaco/dno075-2020/wiki/HTML)! Pero las propiedades que corresponde usar cuando se trata de gráficos en SVG son `stroke` y `fill`.
+Si ya conoces [CSS](https://github.com/profesorfaco/dno075-2020/wiki/CSS), tu primera idea podría ser: ¡Voy a modificar bordes y fondos con propiedades `border` y `background`, tal como hago con los elementos en [HTML](https://github.com/profesorfaco/dno075-2020/wiki/HTML)! Pero las propiedades que corresponde usar cuando se trata de gráficos en SVG son `stroke` y `fill`; 
+[SVG tiene su propio conjunto de elementos, atributos y propiedades](https://css-tricks.com/svg-properties-and-css/).
 
 - - - - - - - - -
 
