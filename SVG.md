@@ -15,11 +15,12 @@ De otra manera se ve un elemento lleno, así como `<text x="10" y="10">I LOVE SV
 Ahora bien, un elemento vacío puede convertirse para incluir dentro suyo a otro elemento (vacío) de animación:
 
 ```
-<rect x="10" y="10" width="100" height="100" />
-
-<rect x="120" y="10" width="100" height="100">
-<animate attributeType="CSS" attributeName="opacity" from="1" to="0" dur="5s" repeatCount="indefinite" />
-</rect>
+<svg x="0px" y="0px" viewBox="0 0 240 100" xmlns="http://www.w3.org/2000/svg">
+	<rect x="10" y="10" width="100" height="100" />
+	<rect x="120" y="10" width="100" height="100">
+		<animate attributeType="CSS" attributeName="opacity" from="1" to="0" dur="5s" repeatCount="indefinite" />
+	</rect>
+</svg>
 ```
 
 Tal como pueden ver en el ejemplo recién presentado, una animación en SVG puede aprovechar la propiedad [opacity](https://www.w3schools.com/cssref/css3_pr_opacity.asp) de [CSS](https://github.com/profesorfaco/dno075-2020/wiki/CSS). Lo que insinúa otra posibilidad:
