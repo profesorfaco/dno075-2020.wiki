@@ -1,4 +1,4 @@
-SVG es Scalable Vector Graphics, un estándar abierto desarrollado por la [W3C](https://www.w3.org/TR/SVG/) desde 1999. Es muy similar a lenguaje [HTML](https://github.com/profesorfaco/dno075-2020/wiki/HTML), tanto que le podemos llamar dialecto.
+SVG es Scalable Vector Graphics, un estándar abierto desarrollado por la [World Wide Web Consortium (W3C)](https://www.w3.org/TR/SVG/) desde 1999. Es muy similar a lenguaje [HTML](https://github.com/profesorfaco/dno075-2020/wiki/HTML), tanto que le podemos llamar dialecto.
 
 Este dialecto ofrece una serie de elementos gráficos vectoriales en los que se deben usar atributos específicos para establecer sus características básicas. 
 
