@@ -25,18 +25,21 @@ Ahora bien, un elemento vacío puede convertirse para incluir dentro suyo a otro
 Tal como pueden ver en el ejemplo recién presentado, una animación en SVG puede aprovechar la propiedad [opacity](https://www.w3schools.com/cssref/css3_pr_opacity.asp) de [CSS](https://github.com/profesorfaco/dno075-2020/wiki/CSS). Lo que insinúa otra posibilidad:
 
 ```
-<svg x="0px" y="0px" viewBox="0 0 500 500" xmlns="http://www.w3.org/2000/svg">
-<style type="text/css">
-.uno{fill:#FF0000;}
-.dos{fill:#FFFFFF; font-family:'Helvetica'; font-size:48px;}
-</style>
-<g>
-<rect x="20" y="20" class="uno" width="460" height="460"/>
-<text transform="matrix(1 0 0 1 115.2812 259.0645)" class="dos">I LOVE SVG</text>
-</g>
+<svg x="0px" y="0px" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+	<style type="text/css">
+		.uno{fill:#FF0000;}
+		.dos{fill:#FFFFFF;}
+	</style>
+	<g x="10" y="10">
+		<rect class="uno" width="80" height="80"/>
+		<text transform="matrix(1 0 0 1 40 40)" text-anchor="middle" class="dos">I &#10084; SVG</text>
+	</g>
 </svg>
 ```
+
 Dentro del SVG, podemos agregar [CSS](https://github.com/profesorfaco/dno075-2020/wiki/CSS); también podemos afectar los elementos de un SVG desde un CSS aplicado a la página HTML que lo contiene.
+
+Si ya conoces [CSS](https://github.com/profesorfaco/dno075-2020/wiki/CSS), tu primera idea podría ser: ¡Voy a modificar bordes y fondos con propiedades `border` y `background`, tal como hago con los elementos en [HTML](https://github.com/profesorfaco/dno075-2020/wiki/HTML)! Pero las propiedades que corresponde usar cuando se trata de gráficos en SVG son `stroke` y `fill`.
 
 - - - - - - - - -
 
