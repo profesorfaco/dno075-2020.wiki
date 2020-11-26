@@ -10,7 +10,7 @@ Las variables son conceptos abstractos que permiten almacenar y recuperar datos 
 
 - Los nombre de las variables deben ser significativos para mejorar la legibilidad de los programas. Además, deben evitar llamarse con palabras reservadas que tienen significados especiales en los programas y normalmente usar un primer carácter numérico.
 
-En JavaScript puedo tener las siguientes variables: 
+En JavaScript podemos tener variables que se vean como las siguientes: 
 
 ```
 var a = true;
@@ -24,7 +24,7 @@ var d = ["u","n","o"];
 var e = {primera:"u", segunda:"n", tercera:"o"};
 ```
 
-Además de la declarar las variables con un `var` antes del nombre de la variable (`a`, `b`, `c`, `d` y `e` en ejemplo), en JavaScript se pueden utilizar `let` y `const`. Para saber dónde, cuándo y por qué usarlas, revisa este artículo: https://medium.com/@tatymolys/var-let-y-const-donde-cuando-y-por-qu%C3%A9-d4a0ee66883b
+Además de la declarar las variables con un `var` antes del nombre de cada variable (`a`, `b`, `c`, `d` y `e` en ejemplo), en JavaScript se pueden utilizar `let` y `const`. Para saber dónde, cuándo y por qué usarlas, revisa este artículo: https://medium.com/@tatymolys/var-let-y-const-donde-cuando-y-por-qu%C3%A9-d4a0ee66883b
 
 - - - - - - - - - - 
 
