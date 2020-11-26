@@ -1,12 +1,42 @@
-<p>Javascript es un lenguaje de programación que, originalmente, se ejecuta del <a href="https://es.wikipedia.org/wiki/Lado_del_cliente">lado del cliente</a> para aportar interactividad y dinamismo a las páginas web.
+Javascript es un lenguaje de programación. Con JavaScript se pueden escribir secuencias de instrucciones con lo que una computadora realiza una tarea determinada. En la realización de esta tareas las computadoras procesan datos que deben ser almacenados. Para almacenar datos, los lenguajes de programación usan variables:
+
+Las variables son conceptos abstractos que permiten almacenar y recuperar datos sin tener que recordar los números de las posiciones de memoria.
+
+- Las variable están asociadas con un nombre, una dirección, un tipo, un valor, un alcance y un tiempo de vida.
+
+- A las variables se les puede declarar, inicializar, asignar valores y transferir valores de otras variables.
+
+- Las inicializaciones de las variables pueden ser parte de la misma instrucción que las declara.
+
+- Los nombre de las variables deben ser significativos para mejorar la legibilidad de los programas. Además, deben evitar llamarse con palabras reservadas que tienen significados especiales en los programas y normalmente usar un primer carácter numérico.
+
+En JavaScript puedo tener las siguientes variables: 
+
+```
+var a = true;
+
+var b = 1;
+
+var c = "uno";
+
+var d = ["u","n","o"];
+
+var e = {primera:"u", segunda:"n", tercera:"o"};
+```
+
+Además de la declarar las variables con un `var` antes del nombre de la variable (`a`, `b`, `c`, `d` y `e` en ejemplo), en JavaScript se pueden utilizar `let` y `const`. Para saber dónde, cuándo y por qué usarlas, revisa este artículo: https://medium.com/@tatymolys/var-let-y-const-donde-cuando-y-por-qu%C3%A9-d4a0ee66883b
+
+- - - - - - - - - - 
+
+Javascript es un lenguaje de programación que, originalmente, se ejecuta del <a href="https://es.wikipedia.org/wiki/Lado_del_cliente">lado del cliente</a> para aportar interactividad y dinamismo a las páginas web.
 
 Cuando [JavaScript](https://developer.mozilla.org/es/docs/Web/JavaScript/Guide) se ejecuta **no modifica directamente el código fuente de la página web** sino que el [DOM](https://es.wikipedia.org/wiki/Document_Object_Model) de la misma. 
 
 Nosotros podemos seguirle la pista a esta ejecución mediante la [Consola de JavaScript](https://transferwise.com/es/help/article/2247654/tecnico-navegador/como-abrir-la-consola-de-tu-navegador) que incluyen los navegadores.
 
-- - - - - - - - - - 
-
-JavaScript se puede incluir dentro de un elemento HTML, como variable de un atributo: 
+- - - - - - - - - -
+ 
+En el código fuente, que no modifica directamente, JavaScript puede ocupar distintos lugares. Se puede incluir dentro de un elemento HTML, como variable de un atributo: 
 
 ```
 <button onclick="alert('Soy una alerta');">Soy un botón</button>
